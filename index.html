@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Modificar texto de title de acuerdo a contenido -->
+  <title>Bonjour Cafe</title>
+  <!-- Modificar content="" de acuerdo a contenido -->
+  <meta name="description" content="Trabajo en clase FE II">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <!-- Poner nombre de proyecto -->
+      <a class="brand" href="index.html">Bonjour cafe</a>
+      <nav class="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="proyecto.html">Proyecto</a></li>
+          <!-- Agregar a continuación el elemento Proyecto -->
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero container">
+      <h1>Bonjour cafe</h1>
+      <p>Descubrí un espacio acogedor donde el aroma a café de especialidad se mezcla con la pastelería artesanal y un ambiente único. Perfecto para disfrutar, trabajar o encontrarte con amigos, Bonjour Café te invita a vivir una experiencia distinta en el corazón de Palermo. ☕🥐
+</p>
+      <!-- link a proyecto.html -->
+      <a href="proyecto.html" class="button" >¡Conocenos!</a>
+      <a href="contacto.html" class="button" >¡Contactanos!</a> 
+      <!-- agregar otro botón a contacto.html -->
+      <!-- Es un CTA(call to action) -->
+    </section>
+
+    <section class="features container">
+      <h2>Vení a conocer nuestras especialidades</h2>
+      <div class="grid">
+        <article class="card">
+        <img class="card-img" src="assets/Cafe.png" width="600" height="400" alt="Cafe y roll de chocolate Dubai"> 
+        <div class="card-body">
+          <h3>Roll de chocolate Dubai</h3>
+          <p>Dejate tentar por nuestro Roll de Chocolate Dubái: una masa suave y esponjosa, rellena con chocolate intenso y coronada con un baño brillante y delicado.</p>
+        </div>
+        </article>
+        <article class="card">
+        <img class="card-img" src="assets/Mediaslunas.png" width="600" height="400" alt="Medialunas">
+        <div class="card-body">
+        <h3>Amor a Primera Miga</h3>
+          <p>Recién horneadas, doradas y suaves por dentro, nuestras medialunas son el acompañamiento perfecto para tu café de especialidad. Ya sea dulces o saladas, cada bocado es puro placer y frescura.</p>
+        </div>  
+        </article>
+        <article class="card">
+        <img class="card-img" src="assets/Pastel Macaron Grid.png" width="600" height="400" alt="Macarons">
+          <div class="card-body">
+            
+          <h3>Macalicious</h3>
+          <p>Celebrá el sabor y los colores de nuestro país con nuestros macarons artesanales celestes y blancos. Delicados, crocantes por fuera y suaves por dentro, son el dulce perfecto para compartir y disfrutar con un buen café.</p>
+        </div>
+        </article>
+      </div>
+    </section>
+    <!-- Agregarle una clase a la seccion que se llame "social-proof container" -->
+    <section class="social-proof container" >
+      <h2>Resultados</h2>
+      <ul class="kpis" role="list">
+        <li><strong>+38%</strong> más ventas</li>
+        <li><strong>‑32%</strong> tiempo de espera</li>
+        <li><strong>AA</strong> certificación del CoffeWorld INC</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <footer class="site-footer">
+  <div class="container footer-content">
+    <!-- Columna 1: Logo y descripción -->
+    <div class="footer-col">
+      <h3 class="brand">Bonjour Café</h3>
+      <p>Un rincón acogedor donde el buen café, la pastelería artesanal y el mejor ambiente se encuentran. ☕🥐</p>
+    </div>
+
+    
+
+    <!-- Columna 3: Contacto -->
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <p>📍 Palermo, Buenos Aires</p>
+      <p>📧 <a href="mailto:info@bonjourcafe.com">info@bonjourcafe.com</a></p>
+      <p>📞 ‪+54 11 4567 8900‬</p>
+    </div>
+
+
+  </div>
+
+  <!-- Barra inferior -->
+  <div class="footer-bottom">
+    <p>© <span id="anio"></span> Bonjour Café. <span class="u-visually-hidden">Todos los derechos reservados.</span></p>
+  </div>
+  </footer>
+
+</body>
+</html>
